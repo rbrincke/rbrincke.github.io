@@ -8,6 +8,13 @@ import SnakebytesTuple from "./snakebytes-tuple.vue";
 import SnakebytesScope from "./snakebytes-scope.vue";
 
 export const articles: Record<string, ArticleHeader> = {
+    'constrained-optimization': {
+        title: "Constrained optimization with Lagrangians",
+        date: "2026-12-19",
+        summary: "Why the Lagrangian solves a constrained optimization problem.",
+        tags: ['Mathematics', 'Optimization'],
+        component: () => import('./constrained-optimization.vue')
+    },
     'programming-a-puzzle-game': {
         title: "Programming a puzzle game",
         date: "2026-02-01",
